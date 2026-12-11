@@ -209,6 +209,15 @@
 
 / {
   behaviors {
+    // tap to toggle numeric layer, hold to get a momentary layer
+    mo_tog: behavior_mo_tog {
+            compatible = "zmk,behavior-hold-tap";
+            #binding-cells = <2>;
+            flavor = "hold-preferred";
+            tapping-term-ms = <200>;
+            bindings = <&mo>, <&tog>;
+        };
+
     OMIT_IF_NO_REF meh_f1: meh_f1 { // raccourci pour activer flow launcher
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
