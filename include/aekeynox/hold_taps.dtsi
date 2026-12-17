@@ -38,7 +38,7 @@
 
 #define H_S &hrm LALT
 #define H_D &mhhrm LSHIFT
-#define H_F &hrm CTL_CMD
+#define H_F &hrm_f_balanced CTL_CMD
 #define H_J &hrm LCTL
 #define H_K &mhhrm LSHIFT
 #define H_L &hrm LALT
@@ -62,7 +62,7 @@
   #define HRM_A    H_A A
   #define HRM_S    H_S S
   #define HRM_D    H_D D
-  #define H_F &hrm_f_balanced CTL_CMD
+  #define HRM_F    H_F F
   #define HRM_J    H_J J
   #define HRM_K    H_K K
   #define HRM_L    H_L L
