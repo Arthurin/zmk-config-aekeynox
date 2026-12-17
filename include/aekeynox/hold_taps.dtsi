@@ -62,7 +62,7 @@
   #define HRM_A    H_A A
   #define HRM_S    H_S S
   #define HRM_D    H_D D
-  #define HRM_F    H_F F
+  #define H_F &hrm_f_balanced CTL_CMD
   #define HRM_J    H_J J
   #define HRM_K    H_K K
   #define HRM_L    H_L L
@@ -209,6 +209,20 @@
 
 / {
   behaviors {
+
+    // Special HRM for F: balanced 
+    OMIT_IF_NO_REF hrm_f_balanced: homerow_mod_f_balanced {
+        compatible = "zmk,behavior-hold-tap";
+        #binding-cells = <2>;
+
+        tapping-term-ms = <TAPPING_TERM>;
+        quick-tap-ms = <QUICK_TAP>;
+
+        flavor = "balanced";
+
+        bindings = <&kp>, <&kp>;
+    };
+
     // tap to toggle numeric layer, hold to get a momentary layer
     mo_tog: behavior_mo_tog {
             compatible = "zmk,behavior-hold-tap";
