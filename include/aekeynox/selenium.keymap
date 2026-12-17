@@ -78,14 +78,14 @@
       )>;
     };
 
-    // 4. LeftNavRightNum - le pouce gauche à accès aux touches espace et entrée en mirroir du pouce droit
-    //                    -- la partie de droite pourrait être remplacée pour autre chose comme du controle de la souris. 
-    //                    -- À terme, soit je garde le pavé numérique en miroir soit j’ai deux layers avec la partie droite du clavier de disponible
+    // 4. LeftNavigation
+    //                    -- la partie de droite ne sert pas, si je veux réduire la charge de la main gauche
+    //                    -- je pourrais l’utiliser à nouveau pour les chiffres et supprimer le layer numérique
     nav_num_layer: nav_num_layer {
       display-name = "LeftNavRightNum";
       bindings = <SELENIUM_KEYMAP_BINDINGS(
-        &trans  ,  &kp ESC  &kp LEFT &kp UP   &kp RIGHT   &kp LC(DEL)   ,   &to NUM_LOCK_LAYER S_N7  S_N8  S_N9  S_MONEY  ,  &trans ,
-        &trans  ,  &kp LSHIFT    &kp CMD(LEFT) &kp DOWN  &kp CMD(RIGHT)  &kp DEL   ,   S_MINUS            S_N4  S_N5  S_N6  S_N0    ,  &trans ,
+        &trans  ,  &kp ESC  &kp LEFT &kp UP   &kp RIGHT   &kp DEL   ,   &to NUM_LOCK_LAYER S_N7  S_N8  S_N9  S_MONEY  ,  &trans ,
+        &trans  ,  &kp LSHIFT    &kp CMD(LEFT) &kp DOWN  &kp CMD(RIGHT)  &kp LC(DEL)   ,   S_MINUS            S_N4  S_N5  S_N6  S_N0    ,  &trans ,
         &trans  ,  X_UNDO   X_CUT    X_COPY   X_PASTE   X_REDO      ,   S_DOT            S_N1  S_N2  S_N3  S_COMMA   ,  &trans ,
       &trans , &kp BACKSPACE , &trans   ,   &trans , &trans , &EZ_LSK(RALT)
       )>;
